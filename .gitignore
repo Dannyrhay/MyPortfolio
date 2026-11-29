@@ -1,7 +1,0 @@
-# graft's local graph cache — regenerable, not committed (run `graft build`).
-/.graft-local/
-/node_modules/
-/dist/
-/test-results/
-/artifacts/portfolio-dist.zip
-/*.tsbuildinfo

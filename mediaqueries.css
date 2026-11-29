@@ -1,0 +1,190 @@
+@media screen and (min-width: 1500px) {
+  .experience-details-container .about-containers {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 5rem;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .details-container {
+    margin: 0;
+    height: 100%;
+  }
+}
+
+@media screen and (max-width: 1500px) {
+  #profile {
+    height: 100%;
+    margin-bottom: 6rem;
+  }
+  .about-containers {
+    flex-wrap: wrap;
+  }
+  #contact,
+  #projects {
+    height: fit-content;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  #desktop-nav {
+    display: none;
+  }
+  #hamburger-nav {
+    display: flex;
+  }
+  #experience,
+  .experience-details-container {
+    margin-top: 2rem;
+  }
+  #profile,
+  .section-container {
+    display: block;
+  }
+  .arrow {
+    display: none;
+  }
+  section,
+  .section-container {
+    height: fit-content;
+  }
+  section {
+    margin: 0 5%;
+  }
+  .section__pic-container {
+    width: 275px;
+    height: 275px;
+    margin: 0 auto 2rem;
+  }
+  .about-containers {
+    margin-top: 5;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .cv-preview-img {
+    width: 75vw;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 0.5rem;
+}
+
+  #contact,
+  footer {
+    height: auto;
+  }
+  #profile {
+    height: 50vh;
+    margin-bottom: 0;
+  }
+  article {
+    font-size: 1rem;
+  }
+  footer nav {
+    height: fit-content;
+    margin-bottom: 2rem;
+  }
+  .about-containers,
+  .contact-info-upper-container,
+  .btn-container {
+    flex-wrap: wrap;
+  }
+  .contact-info-container {
+    margin: 0;
+  }
+  .contact-info-container p,
+  .nav-links li a {
+    font-size: 1rem;
+  }
+  .experience-sub-title {
+    font-size: 1.25rem;
+  }
+  .logo {
+    font-size: 1.5rem;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+  .section__pic-container {
+    width: auto;
+    height: 46vw;
+    justify-content: center;
+  }
+  .section__text__p2 {
+    font-size: 1.25rem;
+  }
+  .title {
+    font-size: 2rem;
+  }
+  .text-container {
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .about-card {
+    flex-direction: column;
+  }
+
+  .profile-info, .map-container {
+    width: 100%;
+  }
+
+  .content-cards {
+    flex-direction: column;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #about.new-about {
+    padding: 4rem 5%;
+  }
+
+  #about.new-about .title {
+    font-size: 2.5rem;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .testimonials-container {
+    flex-wrap: wrap;
+  }
+
+  .testimonial-card {
+    width: calc(50% - 1rem);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #testimonials {
+    padding: 4rem 5%;
+  }
+
+  .testimonial-card {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .testimonials-container {
+    flex-wrap: wrap;
+  }
+
+  .testimonial-card {
+    width: calc(50% - 1rem);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #testimonials {
+    padding: 4rem 5%;
+  }
+
+  .testimonial-card {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+}
